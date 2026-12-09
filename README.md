@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Faço uns conteúdos e aqui estão algumas tecnologias que eu ja brinquei ou ainda brinco kakak.</p>
+<p align="left">faço uns conteudos e aqui estão algumas tecnologias que eu ja brinquei ou ainda brinco kakak.</p>
 
 ###
 
